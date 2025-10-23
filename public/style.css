@@ -1,0 +1,12 @@
+body {
+    background-color: #f5f8ff;
+}
+
+h1, .navbar-brand {
+    font-family: "Poppins", sans-serif;
+}
+
+img {
+    max-width: 100%;
+    border-radius: 15px;
+}
